@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# never commit aws credentials
+.aws/
+*.pem
+
+# mac/windows
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
